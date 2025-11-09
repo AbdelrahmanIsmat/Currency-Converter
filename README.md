@@ -1,4 +1,5 @@
-# 💰 Currency Converter CLI This project is a **Python CLI currency converter** where users can convert amounts between currencies in real time. It also allows viewing exchange rates for single units or multiple currencies and keeps a **conversion history**. ---
+# 💰 Currency Converter CLI 
+This project is a **Python CLI currency converter** where users can convert amounts between currencies in real time. It also allows viewing exchange rates for single units or multiple currencies and keeps a **conversion history**. ---
 
 📂 Project Structure
 currency-converter/ │ ├── currency_converter.py ← Main Python script ├── README.md ← Project documentation └── conversion_history.txt ← Stores conversion history (auto-generated) --- ##
